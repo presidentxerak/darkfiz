@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Darkfiz — Marketplace NFT XRP</title>
+</head>
+<body class="page">
+  <header class="topbar">
+    <a class="logo" href="index.html">DARKFIZ</a>
+    <nav>
+      <a href="game.html">Château</a>
+      <a href="marketplace.html" class="active">Marketplace</a>
+      <a href="lore.html">Codex</a>
+      <a href="https://xrp.cafe/collection/darkfiz" target="_blank" rel="noopener">xrp.cafe ↗</a>
+    </nav>
+  </header>
+
+  <section class="mk-hero">
+    <h1>LA GALERIE DE DARKFIZ</h1>
+    <p>Les dernières reliques colorées arrachées au Registre avant que Le Vide ne boive le monde.
+       Chaque pièce est une salle-coffre du château. Collection officielle sur le réseau XRP.</p>
+    <div id="mk-status" class="mk-status">Connexion au Registre…</div>
+  </section>
+
+  <div class="mk-controls">
+    <input id="search" type="text" placeholder="Rechercher une relique…" />
+    <select id="sort">
+      <option value="default">Trier : par défaut</option>
+      <option value="name">Nom (A→Z)</option>
+      <option value="price-asc">Prix croissant</option>
+      <option value="price-desc">Prix décroissant</option>
+    </select>
+  </div>
+
+  <main id="grid" class="grid"></main>
+
+  <div id="nft-modal"></div>
+
+  <script type="module" src="/src/main-marketplace.js"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Darkfiz — Le Château</title>
+</head>
+<body class="game-body">
+  <div id="app"></div>
+
+  <!-- HUD layer (populated by hud.js) -->
+  <div id="hud"></div>
+
+  <!-- minimap -->
+  <div id="minimap-wrap">
+    <canvas id="minimap" width="190" height="190"></canvas>
+    <div class="minimap-cap">CARTE — <b>M</b></div>
+  </div>
+
+  <!-- controls hint -->
+  <div id="controls-hint">
+    <span><b>ZQSD/WASD</b> bouger</span>
+    <span><b>Souris</b> viser</span>
+    <span><b>Clic</b> attaquer</span>
+    <span><b>Maj</b> courir</span>
+    <span><b>Espace</b> sauter</span>
+    <span><b>E</b> interagir</span>
+    <span><b>M</b> carte</span>
+    <span><b>1-4</b> armes</span>
+  </div>
+
+  <!-- fullscreen map -->
+  <div id="map-overlay">
+    <div class="map-inner">
+      <h2>CARTE DE DARKFIZ</h2>
+      <canvas id="mapcanvas" width="760" height="620"></canvas>
+      <p class="map-hint">Appuie sur <b>M</b> pour fermer</p>
+    </div>
+  </div>
+
+  <!-- oracle dialogue -->
+  <div id="dialogue"></div>
+
+  <!-- nft detail modal -->
+  <div id="nft-modal"></div>
+
+  <!-- intro -->
+  <div id="intro">
+    <div class="intro-card">
+      <div id="intro-body"></div>
+      <button id="intro-start" class="btn big">⛓ ENTRER DANS DARKFIZ</button>
+      <a class="link-back" href="index.html">← Retour au menu</a>
+    </div>
+  </div>
+
+  <!-- pause -->
+  <div id="pause">
+    <div class="pause-card">
+      <h2>EN PAUSE</h2>
+      <p>Le Registre attend.</p>
+      <button id="pause-resume" class="btn big">Reprendre</button>
+      <div class="pause-links">
+        <a href="marketplace.html">Marketplace</a>
+        <a href="lore.html">Codex / Lore</a>
+        <a href="index.html">Menu</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- end screen -->
+  <div id="endscreen">
+    <div class="end-card">
+      <h1 id="end-title"></h1>
+      <div id="end-body"></div>
+      <div class="end-actions">
+        <button id="end-restart" class="btn big">Recommencer</button>
+        <a class="btn ghost" href="marketplace.html">Voir la Marketplace</a>
+        <a class="btn ghost" href="index.html">Menu</a>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main-game.js"></script>
+</body>
+</html>
